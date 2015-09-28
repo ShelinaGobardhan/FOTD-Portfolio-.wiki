@@ -6,7 +6,8 @@ To test this hypothesis, and to get inspiration for interesting differences, we 
 
 The results:
 
-Frequencies in the book: Harry 2041, he 2096, him 726
-Frequencies in the script: Harry 773, he 221, him 87
+Frequencies in the book: Harry 2041, he 2096, him 726. 
 
-These results cooccur with our hypothesis.
+Frequencies in the script: Harry 773, he 221, him 87.
+
+These results cooccurred with our hypothesis, so we decided to use an adapted version of the script file, without the 'technical' occurrences of 'Harry'.
