@@ -52,6 +52,7 @@ The script did not give the desired output, so another script was used with the 
     cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
 
     cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'Hogwarts|Harry|Voldemort' | column -t
+    
     Harry      543    Harry      2034
     Hogwarts   13     Hogwarts   92
     Voldemort  6      Voldemort  48
