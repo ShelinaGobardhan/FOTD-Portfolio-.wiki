@@ -8,9 +8,9 @@ Obvious elements in Stan's dialect:
 
 4. contraction of word combinations like "'Choo" vs. "What did you" and "dincha" vs. "didn't you".
 
-Scripts to find this kind of gerunds:
+Scripts to find this elements of dialect:
 
-1. (prints only (-o) whole words (-w) ending in "-in'")
+1. Gerunds (prints only (-o) whole words (-w) ending in "-in'"):
 
 cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect_gerund.csv
 
