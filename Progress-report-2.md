@@ -2,7 +2,7 @@ We expected one obvious, but rather disturbing difference between the book and t
 
 By example: in the book, we expect Harry to be referred to about as many times by 'Harry' as by 'he' or 'him', but in the script, we expect almost all references of Harry to be 'Harry'.
 
-To test this hypothesis, and to get inspiration for more interesting differences, we used the program AntConc to make lemma frequency lists of the book file and the script file, and a keyword list of the script frequency list with the book frequency list as reference file.
+To test this hypothesis, and to get inspiration for more interesting differences, we used the program AntConc (http://www.laurenceanthony.net/software/antconc/) to make lemma frequency lists of the book file and the script file, and a keyword list of the script frequency list with the book frequency list as reference file.
 
 The results:
 
