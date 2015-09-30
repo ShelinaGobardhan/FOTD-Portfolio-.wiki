@@ -9,6 +9,7 @@ Making frequency lists of the words in the data sets was easy. We scanned throug
 4. The last idea was making a close up of the language, and especially the use of dialect. Some characters talk in a dialect, like Hagrid and Stan Shunpike (the conductor of the Knight bus), but how is this portrayed in the book and the movie (script)? 
 
 *Creating the script*
+
 But then the more difficult part of comparison started. How do we create a script that runs the data of both sets at the same time, next to each other, and only with the words we want to compare? After a couple hours struggling we managed.
 
 With this command we created a frequency list of both data sets: 
