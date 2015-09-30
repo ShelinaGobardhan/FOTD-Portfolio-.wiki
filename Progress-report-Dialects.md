@@ -1,4 +1,4 @@
-A. Obvious elements in Stan Shunpike's dialect:
+A. Obvious elements of Stan Shunpike's dialect:
 
 1. gerund ending in "-in'" vs. "-ing";
 
@@ -9,7 +9,7 @@ A. Obvious elements in Stan Shunpike's dialect:
 4. contraction of word combinations like "'Choo" vs. "What did you" and "dincha" vs. "didn't you".
 
 
-B. Obvious elements in Rubeus Hagrid's dialect:
+B. Obvious elements of Rubeus Hagrid's dialect:
 
 ...
 
@@ -21,6 +21,10 @@ Scripts to find this elements of dialect:
 cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect_gerund.csv
 
 cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect_gerund.csv
+
+...
+
+2. 
 
 ...
 
