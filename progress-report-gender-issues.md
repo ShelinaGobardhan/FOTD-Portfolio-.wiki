@@ -50,7 +50,7 @@ et cetera
 
 Step 7. 
 Interpretation
-It is striking to notice that one of the most populair stories world wide has such gender issues hidden. 
+- It is striking to notice that one of the most populair stories world wide has such gender issues hidden. 
 
 Step 8.
 Answering the research question my means of gender issues
