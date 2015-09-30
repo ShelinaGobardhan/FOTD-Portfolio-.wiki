@@ -53,9 +53,12 @@ The script did not give the desired output, so another script was used with the 
 
     cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'Hogwarts|Harry|Voldemort' | column -t
     
-    Harry      543    Harry      2034
-    Hogwarts   13     Hogwarts   92
-    Voldemort  6      Voldemort  48
+    Harry      543    
+    Hogwarts   13     
+    Voldemort  6      
+    Harry      2034
+    Hogwarts   92
+    Voldemort  48
 
  
 This was closer to the desired output 
