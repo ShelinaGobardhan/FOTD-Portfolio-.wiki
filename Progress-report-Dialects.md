@@ -10,9 +10,10 @@ Obvious elements in Stan's dialect:
 
 Scripts to find this kind of gerunds:
 
-1. 
+1. (prints only (-o) whole words (-w) ending in "-in'")
 
-cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect.csv
+cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect_gerund.csv
 
-cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect.csv
+cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect_gerund.csv
 
+TO BE CONTINUED
