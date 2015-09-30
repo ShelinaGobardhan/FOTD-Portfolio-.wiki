@@ -2,7 +2,7 @@ One of the topics of choice to highlight is gender issues and if/how they occur 
 
 Instead of scrolling trough the whole frequency lists of the book and the filmscript, scripts will be made to be able to work faster and more efficient.
 
-'He' and 'She'
+**'He' and 'She'**
 
 Step 1. cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'She|He' | column -t 
 
