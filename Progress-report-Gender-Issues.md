@@ -12,7 +12,8 @@ Problem: Al the words started with 'he' occured.
 Step 2.   
 cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t outcome: He 54 She 10 he 61 she 9 HE 14 He 608 SHE 4 She 113 he 1474 she 251 problem: distinction between capital letters and lower case letters.
 
-Step 3. Merging uppercase and lowercase for both the filmscript and the book:  
+Step 3.   
+Merging uppercase and lowercase for both the filmscript and the book:  
 
 tr '[a-z]' '[A-Z]' < azkabanbook.word_freq.csv |
 tr -sc '[A-Z]' '[\012*]' | sort | uniq -c
@@ -21,17 +22,22 @@ tr -sc '[A-Z]' '[\012*]' | sort | uniq -c
 
 outcome: no distinction between capitals and lower case letters anymore
 
-Step 4. cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t Outcome/problem: the same content as during step 2 occurred
+Step 4.   
+cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t Outcome/problem: the same content as during step 2 occurred
 
-Step 5. to solve the problem that occurred during step 4.
+Step 5.   
+to solve the problem that occurred during step 4.
 
-Step 6. Run different gender related words and see what comes out.
+Step 6.  
+Run different gender related words and see what comes out.
 
 - Witch and Wizard
 - Woman/Women and Man/Men
 
-Step 7. Interpretation
+Step 7.   
+Interpretation
 
 - It is striking to notice that one of the most populair stories world wide has such gender issues hidden.
 
-Step 8. Answering the research question my means of gender issues
+Step 8.   
+Answering the research question my means of gender issues
