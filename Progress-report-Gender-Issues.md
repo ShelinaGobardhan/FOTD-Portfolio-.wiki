@@ -4,13 +4,28 @@ Instead of scrolling trough the whole frequency lists of the book and the filmsc
 
 **'He' and 'She'**
 
-Step 1.   
-cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'She|He' | column -t 
+Step 1.
+cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >     azkabanbook.word_freq.csv
 
-Problem: Al the words started with 'he' occured.
+cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
+
+cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'he|she' | column -t
+
+Problem: Al the words that start with 'he' occurred.
 
 Step 2.   
-cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t outcome: He 54 She 10 he 61 she 9 HE 14 He 608 SHE 4 She 113 he 1474 she 251 problem: distinction between capital letters and lower case letters.
+cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t outcome:   He 54  
+She 10  
+he 61  
+she 9  
+HE 14  
+He 608  
+SHE 4  
+She 113  
+he 1474  
+she 251  
+  
+Problem: distinction between capital letters and lower case letters.
 
 Step 3.   
 Merging uppercase and lowercase for both the filmscript and the book:  
