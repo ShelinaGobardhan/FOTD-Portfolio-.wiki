@@ -12,4 +12,4 @@ Script to find this kind of gerunds:
 
 cat azkabanbook.txt | grep -o -w -E "\w+in'" | column -t > azkabanbook_dialect.csv
 
-cat azkabanscript.txt | grep -o -w -E "\w+in'" | azkabanscript_dialect.csv
+cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect.csv
