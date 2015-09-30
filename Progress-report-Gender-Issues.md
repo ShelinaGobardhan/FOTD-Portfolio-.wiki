@@ -4,7 +4,7 @@ Instead of scrolling trough the whole frequency lists of the book and the filmsc
 
 **'He' and 'She'**
 
-Step 1.
+Step 1.  
 cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >     azkabanbook.word_freq.csv
 
 cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
