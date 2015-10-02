@@ -44,7 +44,9 @@ To get a sorted list the following command was used:
 
     join bookcharacters.csv scriptcharacters.csv| column -t | sort -n -k2 | uniq
 
-And with this the output was finally ready for analysation. 
+And with this the output was finally ready for analyzation.
+
+What this list shows are the names of the characters that appear in both the book and the script. Compared to the input in the code the outputted list of names is considerably shorter. From this we can already conclude that not all the characters that appear in the book are also mentioned and/or given screen time in the movie. 
 
 
 
