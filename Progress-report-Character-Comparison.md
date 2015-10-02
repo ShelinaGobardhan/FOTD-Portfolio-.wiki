@@ -5,27 +5,20 @@ For the purpose of comparing the appearance of characters in the movie adaptatio
     cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'Harry|Potter|Bathilda|Bagshot|Wendelin|Vernon|Dursley|Petunia|Dudley|Ron|Weasley|Hermione|Granger|Hedwig|Lily|James|Errol|Arthur|Bill|Molly|Scabbers|Ginny|Percy|Fred|George|Hagrid|Minvera|McGonagall|Sirius|Black|Marge|Ripper|Fubster|Stan|Shunpike|Neville|Longbottom|Ernie|Prang|Marsh|Cornelius|Fudge|Minister|Voldemort|Tom|Florean|Fortescue|Malkin|Cassandra|Vablatsky|Seamus|Finnigan|Dean|Thomas|Crookshanks|Penelope|Clearwater|Remus|Lupin|Draco|Malfoy|Vincent|Crabbe|Gregory|Goyle|Poppy|Pomfrey|Albus|Dumbledore|Professor|Kettleburn|Pansy|Parkinson|Cadogan|Fang|Sibyll|Trelawney|Buckbeak|Parvati|Patil|Lavender|Brown|Colin|Creevey|Argus|Filch|Hannah|Abbott|Marcus|Flint|Cedric|Diggory|Davey|Gudgeon|Moony|Wormtail|Padfoot|Prongs|Rosmerta|Peter|Pettigrew|Derek|Vector|Ernie|MacMillian|Cho|Chang|Davies|Warrington|Montague|Derrick|Bole|Walden|Macnair' | column -t
 
 
-Black          76
+>Black         76
 
-Brown          2
+>Brown         2
 
-Buckbeak       54
+>Buckbeak      54
 
-Cadogan        5
+>Cadogan       5
 
-Chocolate      1
+>...
 
-Cornelius      1
 
-Crabbe         11
+One could no longer tell which results were from the script, which were from the book and looking up certain names to compare them took too much time because the lists were put below eachtother and couldn't be viewed next to eachother. 
 
-Crookshanks    8
-
-...
-
-One could no longer tell which results were from the script, which were from the book and looking up certain names to compare them took too much time. 
-
-So make the script easier to use a few additional changes were made: 
+So to make the script easier to use a few additional changes were made: 
 
     cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'Harry|Potter|Bathilda|Bagshot|Wendelin|Vernon|Dursley|Petunia|Dudley|Ron|Weasley|Hermione|Granger|Hedwig|Lily|James|Errol|Arthur|Bill|Molly|Scabbers|Ginny|Percy|Fred|George|Hagrid|Minvera|McGonagall|Sirius|Black|Marge|Ripper|Fubster|Stan|Shunpike|Neville|Longbottom|Ernie|Prang|Marsh|Cornelius|Fudge|Minister|Voldemort|Tom|Florean|Fortescue|Malkin|Cassandra|Vablatsky|Seamus|Finnigan|Dean|Thomas|Crookshanks|Penelope|Clearwater|Remus|Lupin|Draco|Malfoy|Vincent|Crabbe|Gregory|Goyle|Poppy|Pomfrey|Albus|Dumbledore|Professor|Kettleburn|Pansy|Parkinson|Cadogan|Fang|Sibyll|Trelawney|Buckbeak|Parvati|Patil|Lavender|Brown|Colin|Creevey|Argus|Filch|Hannah|Abbott|Marcus|Flint|Cedric|Diggory|Davey|Gudgeon|Moony|Wormtail|Padfoot|Prongs|Rosmerta|Peter|Pettigrew|Derek|Vector|Ernie|MacMillian|Cho|Chang|Davies|Warrington|Montague|Derrick|Bole|Walden|Macnair' | column –t
 
@@ -35,4 +28,25 @@ So make the script easier to use a few additional changes were made:
 
     join bookcharacters.csv scriptcharacters.csv| column -t
 
-This gave a more readable and clear output.
+This gave a more readable and clear output were the frequencies of the book and script could be seen next to eachother: 
+
+>Black        337   76
+
+>Brown        7     2
+
+>Buckbeak     93    54
+
+>Cadogan      16    5
+
+>...
+
+To get a sorted list the following command was used: 
+
+    join bookcharacters.csv scriptcharacters.csv| column -t | sort -n -k2 | uniq
+
+And with this the output was finally ready for analysation. 
+
+
+
+
+
