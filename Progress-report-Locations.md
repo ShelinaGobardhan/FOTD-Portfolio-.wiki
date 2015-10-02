@@ -31,3 +31,25 @@ Shrieking Shack      10  3
 Whomping Willow      15 12  
 
 With the interpretation of all the locations we were wondering what this could tell us about the balance between the chapters in the book and the scenes in the movie. The interpretation is that the locations appear many more times in the book then in the script.  Only we forgot one practical issue. Of course the locations are less mentioned in the script, because the movie shows  the images of the locations and the writer has to describe it with words. In order to answer the main question: ‘How do movies adapted from books differ from the book itself?’ A more closer look at the text for a qualitative analysis is necessary. 
+
+For a closer look at the texts the following codes were used for each word:
+
+$ grep "Azkaban" azkabanbook.txt
+
+$ grep "Azkaban" azkabanscript.txt
+
+The codes for all the words can be found under ‘Code locations comparison’ and the codes with the results can be found under ‘Code locations qualitative analysis’. 
+
+*Qualitative analysis* 
+
+Azkaban is mentioned a lot of times in the book, but the location is never a scene. It’s only mentioned in the conversations of the characters. In the movie Azkaban is mentioned way less by the characters, but the location as a scene appears two times. The first when you see Sirius Black in the newspaper with his prison behind him and the second time when Black explains how he has escaped from it by transforming into a dog. 
+
+Also Hogsmeade is mentioned a lot more in the book, but Hogsmeade is only two times a scene in the book which is the same amount of time Hogsmeade is a scene in the movie. The same counts for Shrieking Shack. Both in the book as in the script Shrieking shack is only two times a scene location. `
+
+Hogwarts is mentioned the most of all the locations (92 times). Although, in the script Hogwarts is mentioned extremely little. But everybody who has seen the movie knows, that Hogwarts is the most  shown scene location in the movie. 
+
+Finally, the location of Whomping Willow is mentioned almost as much as in the book as in the movie. In both texts Whomping Willow is most mentioned as a back ground description and both in the book and in the movie Whomping Willow appears two times as an actual scene location. 
+
+*Conclusion* 
+So, there is actually no big difference between the locations in the book and in the movie. If we relate this interpretation back to the research question then the answer is that for the locations, the movie doesn’t differ a lot from the book, it even adds to the imagination of the readers by showing images of the wonderful world of Hogwarts. 
+
