@@ -51,5 +51,6 @@ Hogwarts is mentioned the most of all the locations (92 times). Although, in the
 Finally, the location of Whomping Willow is mentioned almost as much as in the book as in the movie. In both texts Whomping Willow is most mentioned as a back ground description and both in the book and in the movie Whomping Willow appears two times as an actual scene location. 
 
 *Conclusion* 
+
 So, there is actually no big difference between the locations in the book and in the movie. If we relate this interpretation back to the research question then the answer is that for the locations, the movie doesn’t differ a lot from the book, it even adds to the imagination of the readers by showing images of the wonderful world of Hogwarts. 
 
