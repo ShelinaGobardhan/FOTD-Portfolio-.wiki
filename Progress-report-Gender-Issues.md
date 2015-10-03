@@ -4,7 +4,7 @@ Instead of scrolling trough the whole frequency lists of the book and the filmsc
 
 **'He' and 'She'**
 
-**Step 1.  **
+**Step 1**
   
 cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >     azkabanbook.word_freq.csv
 
@@ -14,7 +14,7 @@ cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'he|she' | c
 
 Problem: Al the words that start with 'he' occurred.
 
-**Step 2.  **
+**Step 2**
    
 cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t outcome:   He 54  
 She 10  
@@ -29,7 +29,7 @@ she 251
   
 Problem: distinction between capital letters and lower case letters.
 
-**Step 3.**     
+**Step 3   ** 
 Merging uppercase and lowercase for both the filmscript and the book:  
 
 tr '[a-z]' '[A-Z]' < azkabanbook.word_freq.csv |
@@ -41,12 +41,14 @@ outcome: no distinction between capitals and lower case letters anymore
 
 problem: The merge did not succeed. The numbers that came foreword by running the script had changed significantly. For example 'he' was only mentioned 3 times. Probablely the 2 did not merge but only the upper case came out. After trying a bunch of code we did not succeed so we stuck with what is descrined in step 4. 
 
-**Step 4.**
+**Step 4**  
+
 Running the following code provided a good overview on how many times different female and male words occurred.    
 grep -w -i "he" azkabanscript.word_freq.csv azkabanbook.word_freq.csv
 or appling multiple male and female words instead of just 'he'.
 
-**Step 5.**  
+**Step 5**  
+  
 Just to give an insight in how it looks:
 azkabanscript.word_freq.csv:He	54
 azkabanscript.word_freq.csv:he	61
@@ -63,12 +65,12 @@ Filmscript: male (184), female (41)
 Book: male (2912), female (822)
 
 
-**Step 6. **  
+**Step 6**
 Interpretation
 
 The results show that both the filmscript and the book hide gender issues related aspects. Even though there are two male main characters and only one female main character, so if gender would be equal that means that twice as much ‘he’s’ can occur, ’he’ is almost seven times as much present as ‘she’. It is striking to notice that one of the most populair stories world wide has such gender issues hidden.
 
-**Step 7.  ** 
+**Step 7** 
 Conclusion related to the research question:
 
 We can conclude that there is hardly any difference between the book and the script when it comes to gender issues. The both show a striking difference (see step 6 where the numbers of how many times the gender words occur). The only words that showed gender equality are 'wizard' and 'witch'. 
