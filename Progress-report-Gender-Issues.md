@@ -1,10 +1,11 @@
-One of the topics of choice to highlight is gender issues and if/how they occur within the script and the book. After close reading or deep reading the film script and the book it was clear that male (men, man, wizard, him, himself, his and he) and the female (woman, women, witch, her, hers and herself) words occurred. So distant reading was applied. By running scripts on these words and putting them together in a word count script in the command line, interesting things came forward that can be interpreted. The film script by itself consisted of a majority of male words. What caught the attention was that ‘he’ occurred 61 times and ‘she’ only 9. Even though there are two male main characters and only one female main character, so if gender would be equal that means that twice as much ‘he’s’ can occur, ’he’ is almost seven times as much present as ‘she’.
+One of the topics of choice to highlight is gender issues and if/how they occur within the script and the book. After close reading or deep reading the film script and the book it was clear that male (men, man, wizard, him, himself, his and he) and the female (woman, women, witch, her, hers and herself) words occurred. So distant reading was applied. By running scripts on these words and putting them together in a word count script in the command line, interesting things came forward that can be interpreted. The film script by itself consisted of a majority of male words. 
 
 Instead of scrolling trough the whole frequency lists of the book and the filmscript, scripts will be made to be able to work faster and more efficient.
 
 **'He' and 'She'**
 
 Step 1.  
+  
 cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >     azkabanbook.word_freq.csv
 
 cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
@@ -13,7 +14,8 @@ cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'he|she' | c
 
 Problem: Al the words that start with 'he' occurred.
 
-Step 2.   
+Step 2.  
+   
 cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t outcome:   He 54  
 She 10  
 he 61  
@@ -27,7 +29,7 @@ she 251
   
 Problem: distinction between capital letters and lower case letters.
 
-Step 3.   
+Step 3.     
 Merging uppercase and lowercase for both the filmscript and the book:  
 
 tr '[a-z]' '[A-Z]' < azkabanbook.word_freq.csv |
@@ -36,23 +38,36 @@ tr '[a-z]' '[A-Z]' < azkabanscript.word_freq.csv |
 tr -sc '[A-Z]' '[\012*]' | sort | uniq -c 
 
 outcome: no distinction between capitals and lower case letters anymore
+problem: The merge did not succeed. The numbers that came foreword by running the script had changed significantly. For example 'he' was only mentioned 3 times. Probablely the 2 did not merge but only the upper case came out. After trying a bunch of code we did not succeed so we stuck with what is descrined in step 5. 
 
-Step 4.   
-cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t Outcome/problem: the same content as during step 2 occurred
-
-Step 5.   
-to solve the problem that occurred during step 4.
+Step 5.
+Running the following code provided a good overview on how many times different female and male words occurred.    
+grep -w -i "he" azkabanscript.word_freq.csv azkabanbook.word_freq.csv
+or appling multiple male and female words instead of just 'he'.
 
 Step 6.  
-Run different gender related words and see what comes out.
+Just to give an insight in how it looks:
+azkabanscript.word_freq.csv:He	54
+azkabanscript.word_freq.csv:he	61
+azkabanbook.word_freq.csv:HE	14
+azkabanbook.word_freq.csv:He	608
+azkabanbook.word_freq.csv:he	1474
 
-- Witch and Wizard
-- Woman/Women and Man/Men
+The following came foreword by running different gender related words:
+Filmscript: he (115), she (19), wizard (4), witch (5), man (13), men (0), woman (3), women (0), him (52), her (14)
+Book: he (2096), she (368), wizard (43), witch (42), man (38), men (9), woman (8), women (1), him (726), her (403)
+
+By counting the female words and the male ones all together a better overview can be provided:
+Filmscript: male (184), female (41)
+Book: male (2912), female (822)
+
 
 Step 7.   
 Interpretation
 
-- It is striking to notice that one of the most populair stories world wide has such gender issues hidden.
+The results show that both the filmscript and the book hide gender issues related aspects. Even though there are two male main characters and only one female main character, so if gender would be equal that means that twice as much ‘he’s’ can occur, ’he’ is almost seven times as much present as ‘she’. It is striking to notice that one of the most populair stories world wide has such gender issues hidden.
 
 Step 8.   
-Answering the research question my means of gender issues
+Conclusion related to the research question:
+
+We can conclude that there is hardly any difference between the book and the script when it comes to gender issues. The both show a striking difference (see step 6 where the numbers of how many times the gender words occur). The only words that showed gender equality are 'wizard' and 'witch'. 
