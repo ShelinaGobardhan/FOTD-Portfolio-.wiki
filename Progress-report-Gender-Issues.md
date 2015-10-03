@@ -16,7 +16,8 @@ Problem: Al the words that start with 'he' occurred.
 
 **Step 2**
    
-cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t   
+cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t    
+ 
 outcome:    
 He 54  
 She 10  
