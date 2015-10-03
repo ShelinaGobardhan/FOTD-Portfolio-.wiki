@@ -29,8 +29,7 @@ she 251
   
 Problem: distinction between capital letters and lower case letters.
 
-**Step 3   ** 
-Merging uppercase and lowercase for both the filmscript and the book:  
+**Step 3** Merging uppercase and lowercase for both the filmscript and the book:  
 
 tr '[a-z]' '[A-Z]' < azkabanbook.word_freq.csv |
 tr -sc '[A-Z]' '[\012*]' | sort | uniq -c
