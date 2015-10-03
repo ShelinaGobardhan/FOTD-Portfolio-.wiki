@@ -29,7 +29,9 @@ she 251
   
 Problem: distinction between capital letters and lower case letters.
 
-**Step 3** Merging uppercase and lowercase for both the filmscript and the book:  
+**Step 3**  
+
+Merging uppercase and lowercase for both the filmscript and the book:  
 
 tr '[a-z]' '[A-Z]' < azkabanbook.word_freq.csv |
 tr -sc '[A-Z]' '[\012*]' | sort | uniq -c
@@ -64,12 +66,14 @@ Filmscript: male (184), female (41)
 Book: male (2912), female (822)
 
 
-**Step 6**
+**Step 6**  
+
 Interpretation
 
 The results show that both the filmscript and the book hide gender issues related aspects. Even though there are two male main characters and only one female main character, so if gender would be equal that means that twice as much ‘he’s’ can occur, ’he’ is almost seven times as much present as ‘she’. It is striking to notice that one of the most populair stories world wide has such gender issues hidden.
 
-**Step 7** 
+**Step 7**   
+
 Conclusion related to the research question:
 
 We can conclude that there is hardly any difference between the book and the script when it comes to gender issues. The both show a striking difference (see step 6 where the numbers of how many times the gender words occur). The only words that showed gender equality are 'wizard' and 'witch'. 
