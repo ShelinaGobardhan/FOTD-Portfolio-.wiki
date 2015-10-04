@@ -1,3 +1,9 @@
+WC -W BOOK 108052, SCRIPT 25946 -> 24% INGEDIKT
+
+STAN BOOK CA. 55, SCRIPT 18 -> 33%
+
+HAGRID BOOK 265, SCRIPT 94 -> 36%
+
 A. Obvious elements of Stan Shunpike's dialect:
 
 1. gerund ending in "-in'" vs. "-ing";
@@ -30,8 +36,11 @@ COUNT
 
 68
 7
+10%
+
 4356
 701
+16%
 
 2. "ter" vs. "to":
 
@@ -56,7 +65,7 @@ wc -l azkabanscript_standard_to.csv
 
 461 azkabanscript_standard_to.csv #number of "to" in script
 
-
+BOTH 18%
 
 3. 
 
