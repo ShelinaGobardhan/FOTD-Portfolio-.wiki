@@ -18,9 +18,9 @@ Scripts to find this elements of dialect:
 
 1. Gerunds:
 
-cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect_gerund.csv %prints only (-o) whole words (-w) ending in "-in'"
+cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect_gerund.csv #prints only (-o) whole words (-w) ending in "-in'"
 
-cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect_gerund.csv %prints only (-o) whole words (-w) ending in "-in'"
+cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect_gerund.csv #prints only (-o) whole words (-w) ending in "-in'"
 
 ...
 
