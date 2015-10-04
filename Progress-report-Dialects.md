@@ -11,7 +11,11 @@ A. Obvious elements of Stan Shunpike's dialect:
 
 B. Obvious elements of Rubeus Hagrid's dialect:
 
-...
+1. gerund ending in "-in'" vs. "-ing";
+
+2. "ter" vs. "to";
+
+
 
 
 Scripts to find this elements of dialect:
@@ -22,9 +26,13 @@ cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect_gerund.csv #p
 
 cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect_gerund.csv #prints only (-o) whole words (-w) ending in "-in'"
 
-...
+2. "ter" vs. "to":
 
-2. 
+cat azkabanbook.txt | grep -o -w -E "ter" > azkabanbook_dialect_to.csv #prints all occurrences of the word "ter"
+
+cat azkabanbook.txt | grep -o -w -E "to" > azkabanbook_standard_to.csv #prints all occurrences of the word "to"
+
+3. 
 
 ...
 
