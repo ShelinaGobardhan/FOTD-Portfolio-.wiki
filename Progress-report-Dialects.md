@@ -18,7 +18,7 @@ B. Obvious elements of Rubeus Hagrid's dialect:
 
 
 
-Scripts to find this elements of dialect:
+Scripts to find and count this elements of dialect:
 
 1. Gerunds:
 
