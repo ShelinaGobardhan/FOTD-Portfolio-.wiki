@@ -22,15 +22,22 @@ Scripts to find and count this elements of dialect:
 
 1. Gerunds:
 
-cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect_gerund.csv #prints only (-o) whole words (-w) ending in "-in'"
+cat azkabanbook.txt | grep -o -w -E "\w+in'" > azkabanbook_dialect_gerund.csv #prints a list of only (-o) whole words (-w) ending in "-in'"
 
-cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect_gerund.csv #prints only (-o) whole words (-w) ending in "-in'"
+cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect_gerund.csv #prints a list of only (-o) whole words (-w) ending in "-in'"
+
+COUNT
+
+68
+7
+4356
+701
 
 2. "ter" vs. "to":
 
-cat azkabanbook.txt | grep -o -w -E "ter" > azkabanbook_dialect_to.csv #prints all occurrences of the word "ter"
+cat azkabanbook.txt | grep -o -w -E "ter" > azkabanbook_dialect_to.csv #prints a list of all occurrences of the word "ter" in book
 
-wc -l azkabanbook_dialect_to.csv
+wc -l azkabanbook_dialect_to.csv #counts all occurrences of the word "ter" in book
 
 50 azkabanbook_dialect_to.csv #number of "ter" in book
 
