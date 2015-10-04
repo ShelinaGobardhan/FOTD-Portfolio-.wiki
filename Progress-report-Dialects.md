@@ -30,7 +30,26 @@ cat azkabanscript.txt | grep -o -w -E "\w+in'" > azkabanscript_dialect_gerund.cs
 
 cat azkabanbook.txt | grep -o -w -E "ter" > azkabanbook_dialect_to.csv #prints all occurrences of the word "ter"
 
-cat azkabanbook.txt | grep -o -w -E "to" > azkabanbook_standard_to.csv #prints all occurrences of the word "to"
+wc -l azkabanbook_dialect_to.csv
+
+50 azkabanbook_dialect_to.csv #number of "ter" in book
+
+cat azkabanscript.txt | grep -o -w -E "ter" > azkabanscript_dialect_to.csv
+wc -l azkabanscript_dialect_to.csv
+
+9 azkabanscript_dialect_to.csv #number of "ter" in script
+
+cat azkabanbook.txt | grep -o -w -E "to" > azkabanbook_standard_to.csv
+wc -l azkabanbook_standard_to.csv
+
+2579 azkabanbook_standard_to.csv #number of "to" in book
+
+cat azkabanscript.txt | grep -o -w -E "to" > azkabanscript_standard_to.csv
+wc -l azkabanscript_standard_to.csv
+
+461 azkabanscript_standard_to.csv #number of "to" in script
+
+
 
 3. 
 
