@@ -47,7 +47,7 @@ To get a sorted list the following command was used:
 
 And with this the output was finally ready for analyzation.
 
-**Results & Analyzation:**
+**Results & Analysis:**
 What this list shows are the names of the characters that appear in both the book and the script. Compared to the input in the code the outputted list of names is considerably shorter. From this we can already conclude that not all the characters that appear in the book are also mentioned and/or given screen time in the movie. 
 A difficulty that comes with this list is that because the names and surnames are shown separately from each other one cannot immediately conclude that "Hermoine" is mentioned "668   162" times. One also has to add the number of times the surname is mentioned. so Hermoine is actually mentioned "Hermione     668   162" + "Granger      18    3" = "Hermoine Granger     686   165". However this cannot be applied to characters that e.g. have other family members that are mentioned by the same last same such as Harry and his father James Potter or Draco Malvoy and his father. It is also difficult to apply to characters with surnames that are commonly used words like Sirius Black, where black could also refer to e.g. the black arts. 
 
