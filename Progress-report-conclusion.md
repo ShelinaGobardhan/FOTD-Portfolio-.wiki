@@ -1,0 +1,1 @@
+After described steps, progress reports, runt scripts and interpretation a temporary conclusion can be given. We chose four themes related to the story of Harry Potter and the Prisoner of Azkaban: characters, locations, gender issues and dialects. A beginning of a comparison of the script and the book where made on the basis of these themes. 
