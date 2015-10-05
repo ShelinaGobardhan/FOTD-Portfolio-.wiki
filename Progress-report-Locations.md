@@ -30,7 +30,7 @@ Shrieking Shack      10  3
 
 Whomping Willow      15 12  
 
-With the interpretation of all the locations we were wondering what this could tell us about the balance between the chapters in the book and the scenes in the movie. The interpretation is that the locations appear many more times in the book then in the script.  Only we forgot one practical issue. Of course the locations are less mentioned in the script, because the movie shows  the images of the locations and the writer has to describe it with words. In order to answer the main question: ‘How do movies adapted from books differ from the book itself?’ A more closer look at the text for a qualitative analysis is necessary. 
+With the interpretation of all the locations we were wondering what this could tell us about the balance between the locations in the book and the scene locations in the movie. The interpretation is that the locations appear many more times in the book then in the script.  Only we forgot one practical issue. Of course the locations are less mentioned in the script, because the movie shows  the images of the locations and the writer has to describe it with words. In order to answer the main question: ‘How do movies adapted from books differ from the book itself?’ A more closer look at the text for a qualitative analysis is necessary. 
 
 For a closer look at the texts the following codes were used for each word:
 
