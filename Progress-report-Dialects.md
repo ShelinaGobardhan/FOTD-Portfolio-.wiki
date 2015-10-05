@@ -1,3 +1,5 @@
+Heb inmiddels soorten dialect-occurrences in kaart gebracht, en nu op basis van telling van eerste dialect-occurrences hypothese dat daarvan minder in script terecht is gekomen dan je zou mogen verwachten gezien de algemene indikking naar een kwart van het boek, en de indikking van dialectsprekers naar een derde vergeleken met het boek.
+
 WC -W BOOK 108052, SCRIPT 25946 -> 24% INGEDIKT
 
 STAN BOOK CA. 55, SCRIPT 18 -> 33%
