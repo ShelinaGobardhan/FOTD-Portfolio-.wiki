@@ -1,14 +1,11 @@
-**Locations**
-
 The last element to be compared was ‘locations’. Five important locations were chosen: Azkaban, Hogsmeade, Hogwarts, Shrieking Shack and Whomping Willow. In running the code there occurred no big problems, except one complication. Two of the locations consisted of two words, namely Shrieking Shack and Whomping Willow. It wasn’t possible to get this words resulted next to each other, because the words frequency list order the words under neat each other. 
 
-Startklaar@Startklaar-pc /cygdrive/c/cygwin64/HP
-$ cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanbook.word_freq.csv
 
-Startklaar@Startklaar-pc /cygdrive/c/cygwin64/HP
-$ cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
+    $ cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >       azkabanbook.word_freq.csv
 
-$ join booklocations.csv scriptlocations.csv| column -t
+    $ cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
+
+    $ join booklocations.csv scriptlocations.csv| column -t
 
 Azkaban    47   11
 
@@ -26,21 +23,21 @@ Willow     23  14
 
 Shrieking and Shack are both equally represented in the book and the script. Whomping and Willow are not, but after some close reading ‘willow’ is more mentioned, simply because they are talking about a willow or the book describes a location with the word willow. That’s why the results of the last two locations are interpreted only from the first words:
 
-Shrieking Shack      10  3
+    Shrieking Shack      10  3
 
-Whomping Willow      15 12  
+    Whomping Willow      15 12  
 
 With the interpretation of all the locations we were wondering what this could tell us about the balance between the locations in the book and the scene locations in the movie. The interpretation is that the locations appear many more times in the book then in the script.  Only we forgot one practical issue. Of course the locations are less mentioned in the script, because the movie shows  the images of the locations and the writer has to describe it with words. In order to answer the main question: ‘How do movies adapted from books differ from the book itself?’ A more closer look at the text for a qualitative analysis is necessary. 
 
 For a closer look at the texts the following codes were used for each word:
 
-$ grep "Azkaban" azkabanbook.txt
+    $ grep "Azkaban" azkabanbook.txt
 
-$ grep "Azkaban" azkabanscript.txt
+    $ grep "Azkaban" azkabanscript.txt
 
 The codes for all the words can be found under ‘Code locations comparison’ and the codes with the results can be found under ‘Code locations qualitative analysis’. 
 
-*Qualitative analysis* 
+**Qualitative analysis**
 
 Azkaban is mentioned a lot of times in the book, but the location is never a scene. It’s only mentioned in the conversations of the characters. In the movie Azkaban is mentioned way less by the characters, but the location as a scene appears two times. The first when you see Sirius Black in the newspaper with his prison behind him and the second time when Black explains how he has escaped from it by transforming into a dog. 
 
@@ -50,7 +47,6 @@ Hogwarts is mentioned the most of all the locations (92 times). Although, in the
 
 Finally, the location of Whomping Willow is mentioned almost as much as in the book as in the movie. In both texts Whomping Willow is most mentioned as a back ground description and both in the book and in the movie Whomping Willow appears two times as an actual scene location. 
 
-*Conclusion* 
-
+**Conclusion**
 So, there is actually no big difference between the locations in the book and in the movie. If we relate this interpretation back to the research question then the answer is that for the locations, the movie doesn’t differ a lot from the book, it even adds to the imagination of the readers by showing images of the wonderful world of Hogwarts. 
 
