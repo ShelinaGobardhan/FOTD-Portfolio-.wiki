@@ -7,3 +7,5 @@ Both the book and movie show a striking difference (see step 6 where the numbers
 So, 'how do movies adapted from books differ from the book itself?' Conclusively, we can say that the movie is significantly different from the book when it comes to character appearance. When it comes to gender issues there is hardly any difference between the book and the script. And finally when it comes to locations the movie doesn’t differ a lot from the book. 
 
 But ultimately this outcome is only relative, because only three themes were researched out of the infinitive possibilities we could choose. 
+
+For the second portfolio we strive to add more subjects, one of which zooms in on the use of dialects. Some characters talk in a certain dialect, like Hagrid and Stan Shunpike (the conductor of the Knight bus), but how is this portrayed in the book and the movie (script)? Furthermore we'd like to add visualizations of the covered subjects. 
