@@ -1,4 +1,4 @@
-After the described steps, progress reports, running scripts and interpretations, a temporary conclusion can be given. We chose four themes related to the story of Harry Potter and the Prisoner of Azkaban: characters, locations and gender issues.  A beginning of a comparison of the script and the book where made on the basis of these themes.
+After the described steps, progress reports, running scripts and interpretations, a temporary conclusion can be given. We chose three themes related to the story of Harry Potter and the Prisoner of Azkaban: characters, locations and gender issues.  A beginning of a comparison of the script and the book where made on the basis of these themes.
 
 To summarize our findings up until now: It has shown that not all the characters that appear in the book are also mentioned or given screen time in the movie. For characters that are mentioned and given screen time there is a shift that occurs in the importance of the part of certain characters in the movie adaptation of the book. 
 
