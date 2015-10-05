@@ -1,7 +1,5 @@
 This project started with creating frequency lists of all the words in the book and in the movie script. We used this code:
 
-    grep -E 'harry|hogwarts|voldemort' azkabanbook-wordfreq.txt azkabanscript-wordfreq.txt 
-
     sdiff azkabanbook-wordfreq.txt azkabanscript-wordfreq.txt > wordfreqdif.txt
 
     cat wordfreqdif.txt
