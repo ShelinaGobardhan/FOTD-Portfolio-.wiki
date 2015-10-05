@@ -6,7 +6,7 @@ Making frequency lists of the words in the data sets was easy. We scanned throug
 	
 3. The third idea was looking at the data from a gender issue point of view. Was is the balance between he/she, men/women, and more interestingly wizard/witch?
 	
-4. The last idea was making a comparison of the locations, for example: Hogsmeade, Shrieking Shack and Whomping willow. What does this tell us about the balance between the chapters in the book and the scenes in the movies?	
+4. The last idea was making a comparison of the locations, for example: Hogsmeade, Shrieking Shack and Whomping willow. What does this tell us about the balance between the locations in the book and the scenes locations in the movie?	
 
 *Creating the script*
 
