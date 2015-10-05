@@ -6,29 +6,38 @@ Instead of scrolling trough the whole frequency lists of the book and the filmsc
 
 **Step 1**
   
-cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >     azkabanbook.word_freq.csv
+    cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >     azkabanbook.word_freq.csv
 
-cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
+    cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
 
-cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'he|she' | column -t
+    cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -E 'he|she' | column -t
 
 Problem: Al the words that start with 'he' occurred.
 
 **Step 2**
    
-cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t    
+    cat azkabanscript.word_freq.csv azkabanbook.word_freq.csv | grep -w -i -E 'She|He' | column -t    
  
 outcome:    
-He 54  
-She 10  
-he 61  
-she 9  
-HE 14  
-He 608  
-SHE 4  
-She 113  
-he 1474  
-she 251  
+>He 54  
+
+>She 10  
+
+>he 61  
+
+>she 9  
+
+>HE 14  
+
+>He 608  
+
+>SHE 4  
+
+>She 113  
+
+>he 1474  
+
+>she 251  
   
 Problem: distinction between capital letters and lower case letters.
 
@@ -36,10 +45,10 @@ Problem: distinction between capital letters and lower case letters.
 
 Merging uppercase and lowercase for both the filmscript and the book:  
 
-tr '[a-z]' '[A-Z]' < azkabanbook.word_freq.csv |
-tr -sc '[A-Z]' '[\012*]' | sort | uniq -c
-tr '[a-z]' '[A-Z]' < azkabanscript.word_freq.csv |
-tr -sc '[A-Z]' '[\012*]' | sort | uniq -c 
+    tr '[a-z]' '[A-Z]' < azkabanbook.word_freq.csv |
+    tr -sc '[A-Z]' '[\012*]' | sort | uniq -c
+    tr '[a-z]' '[A-Z]' < azkabanscript.word_freq.csv |
+    tr -sc '[A-Z]' '[\012*]' | sort | uniq -c 
 
 outcome: no distinction between capitals and lower case letters anymore  
 
@@ -48,25 +57,34 @@ problem: The merge did not succeed. The numbers that came foreword by running th
 **Step 4**  
 
 Running the following code provided a good overview on how many times different female and male words occurred.    
-grep -w -i "he" azkabanscript.word_freq.csv azkabanbook.word_freq.csv
+    grep -w -i "he" azkabanscript.word_freq.csv azkabanbook.word_freq.csv
 or appling multiple male and female words instead of just 'he'.
 
 **Step 5**  
   
 Just to give an insight in how it looks:
-azkabanscript.word_freq.csv:He	54
-azkabanscript.word_freq.csv:he	61
-azkabanbook.word_freq.csv:HE	14
-azkabanbook.word_freq.csv:He	608
-azkabanbook.word_freq.csv:he	1474
+
+>azkabanscript.word_freq.csv:He	54
+
+>azkabanscript.word_freq.csv:he	61
+
+>azkabanbook.word_freq.csv:HE	14
+
+>azkabanbook.word_freq.csv:He	608
+
+>azkabanbook.word_freq.csv:he	1474
 
 The following came foreword by running different gender related words:
-Filmscript: he (115), she (19), wizard (4), witch (5), man (13), men (0), woman (3), women (0), him (52), her (14)
-Book: he (2096), she (368), wizard (43), witch (42), man (38), men (9), woman (8), women (1), him (726), her (403)
+
+>Filmscript: he (115), she (19), wizard (4), witch (5), man (13), men (0), woman (3), women (0), him (52), her (14)
+
+>Book: he (2096), she (368), wizard (43), witch (42), man (38), men (9), woman (8), women (1), him (726), her (403)
 
 By counting the female words and the male ones all together a better overview can be provided:
-Filmscript: male (184), female (41)
-Book: male (2912), female (822)
+
+>Filmscript: male (184), female (41)
+
+>Book: male (2912), female (822)
 
 
 **Step 6**  
