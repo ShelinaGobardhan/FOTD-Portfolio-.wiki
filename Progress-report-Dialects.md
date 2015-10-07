@@ -54,9 +54,9 @@ This means that the number of words has decreased to 24% (script) – 10% (scrip
  
 In our subject 'Characters', we found that the occurrences of Stan and Hagrid had decreased in this way:
 
-   Character   Occurrences in book   Occurrences in script2   Book -> script %   
-   Stan                         52                        7                14%  
-   Hagrid                      265                       53                20%    
+    Character   Occurrences in book   Occurrences in script2   Book -> script %   
+    Stan                         52                        7                14%  
+    Hagrid                      265                       53                20%    
 
 All percentages in the table with results are within this range of 'decreasing-percentages' from book to script, except the percentages of 'yeh' vs. 'you'. 'Yeh' is far more used in the script than one would expect.  
 
