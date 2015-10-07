@@ -52,7 +52,11 @@ With the command wc -w we have counted the number of all words in the book, in t
 
 This means that the number of words has decreased to 24% (script) – 10% (script2). 
  
-In our subject 'Characters', the occurrences of Stan had decreased from book 52 to script2 7, which is 14%; the occurrences of Hagrid had decreased from book 265 to script2 53, which is 20%.  
+In our subject 'Characters', we found that the occurrences of Stan and Hagrid had decreased in this way:
+
+   Character   Occurrences in book   Occurrences in script2   Book -> script % 
+   Stan                         52                        7                14%
+   Hagrid                      265                       53                20%  
 
 All percentages in the table with results are within this range of 'decreasing-percentages' from book to script, except the percentages of 'yeh' vs. 'you'. 'Yeh' is far more used in the script than one would expect.  
 
