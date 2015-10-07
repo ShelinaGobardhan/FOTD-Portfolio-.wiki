@@ -44,7 +44,7 @@ These are:
 
 **Conclusion:**
 
-With the command wc -w I have counted the number of all words in the book, in the script, and in the script without stagenames: book 108052 words, script 25946, script2 9808. This means that the number of words has decreased to 24% (script) – 10% (script2).
-In our subject 'Characters', the occurrences of Stan had decreased from book 52 to script2 7, which is 14%; the occurrences of Hagrid had decreased from book 265 to script2 53, which is 20%.
-All percentages in the table with results are within this range of 'decreasing-percentages' from book to script, except the percentages of 'yeh' vs. 'you'. 'Yeh' is far more used in the script than one would expect. 
+With the command wc -w I have counted the number of all words in the book, in the script, and in the script without stagenames: book 108052 words, script 25946, script2 9808. This means that the number of words has decreased to 24% (script) – 10% (script2).  
+In our subject 'Characters', the occurrences of Stan had decreased from book 52 to script2 7, which is 14%; the occurrences of Hagrid had decreased from book 265 to script2 53, which is 20%.  
+All percentages in the table with results are within this range of 'decreasing-percentages' from book to script, except the percentages of 'yeh' vs. 'you'. 'Yeh' is far more used in the script than one would expect.  
 An explanation of this result could be, that it is a simple word to use by an actor to give an idea of speaking dialect.
