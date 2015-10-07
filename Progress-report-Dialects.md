@@ -46,9 +46,9 @@ These are:
 
 With the command wc -w we have counted the number of all words in the book, in the script, and in the script without stagenames: 
 
-    book   108052 words
-    script  25946 words
-    script2  9808 words
+    book   108052 words   100%
+    script  25946 words    24%
+    script2  9808 words    10%
 
 This means that the number of words has decreased to 24% (script) – 10% (script2). 
  
