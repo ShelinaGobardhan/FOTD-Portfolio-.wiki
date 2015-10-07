@@ -58,6 +58,6 @@ In our subject 'Characters', we found that the occurrences of Stan and Hagrid ha
     Stan                         52                        7                14%  
     Hagrid                      265                       53                20%    
 
-All percentages in the table with results are within this range of 'decreasing-percentages' from book to script, except the percentages of 'yeh' vs. 'you'. 'Yeh' is far more used in the script than one would expect.  
+All percentages in the table with results are within this range of 'decreasing-percentages' from book to script, except the percentages of 'yeh' vs. 'you'. The utterance 'yeh' is far more used in the script than one would expect.  
 
 An explanation of this result could be, that it is a simple word to use by an actor to give an idea of speaking dialect.
