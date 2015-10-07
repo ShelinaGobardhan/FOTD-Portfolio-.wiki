@@ -30,17 +30,17 @@ These are:
 
     Utterance   Character(s)      Book number   Script number   Book -> script % 
 
-    in'         Stan and Hagrid     68            7             10%  
-    ing                           4356          701             16% 
+    in'         Stan and Hagrid            68            7             10%  
+    ing                                  4356          701             16% 
 
-    an'         Stan and Hagrid     52           11             21%  
-    and                           2677          465             17%  
+    an'         Stan and Hagrid            52           11             21%  
+    and                                  2677          465             17%  
 
-    ter         Hagrid              50            9             18%  
-    to                            2603          493             19%  
-
-    yeh         Hagrid              59           25             42%  
-    you                           1425          370             26%  
+    ter         Hagrid                     50            9             18%  
+    to                                   2603          493             19%  
+   
+    yeh         Hagrid                     59           25             42%  
+    you                                  1425          370             26%  
 
 **Conclusion:**
 
