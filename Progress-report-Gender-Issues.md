@@ -1,3 +1,10 @@
+Feedback Marijn:
+- For the gender analysis, you could take into account the gender balance of the non-main characters. E.g. if the majority of them are male, than that perhaps partly explains the seven-to-one ratio. Also, running the script gives an error in the last line, there seems to be an stray double quote character.
+
+
+
+
+
 One of the topics of choice to highlight is gender issues and if/how they occur within the script and the book. After close reading or deep reading the film script and the book it was clear that male (men, man, wizard, him, himself, his and he) and the female (woman, women, witch, her, hers and herself) words occurred. So distant reading was applied. By running scripts on these words and putting them together in a word count script in the command line, interesting things came forward that can be interpreted. The film script by itself consisted of a majority of male words. 
 
 Instead of scrolling trough the whole frequency lists of the book and the filmscript, scripts will be made to be able to work faster and more efficient.
