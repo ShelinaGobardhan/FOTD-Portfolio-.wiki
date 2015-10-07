@@ -18,7 +18,8 @@ B. Obvious utterances of Rubeus Hagrid's dialect:
 4. “yeh” vs. “you;  
 5. omission of the 't' in words ending with a 't'.  
 
-We have chosen the utterances with the highest frequency, for statistical reasons. These are:
+We have chosen the utterances with the highest frequency, for statistical reasons. 
+These are:
 
 – -in';  
 – an';  
