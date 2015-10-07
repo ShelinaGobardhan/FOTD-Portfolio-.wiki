@@ -2,6 +2,31 @@ Feedback Marijn:
 - For the gender analysis, you could take into account the gender balance of the non-main characters. E.g. if the majority of them are male, than that perhaps partly explains the seven-to-one ratio. Also, running the script gives an error in the last line, there seems to be an stray double quote character.
 
 
+So the script that has been runt for character comparisons will apply here as well. (see step .. in the script explination of Gender issues.) 
+'Harry|Potter|Bathilda|Bagshot|Wendelin|Vernon|Dursley|Petunia|Dudley|Ron|Weasley|Hermione|Granger|Hedwig|Lily|James
+
+Errol|Arthur|Bill|Molly|Scabbers|Ginny|Percy|Fred|George|Hagrid|Minvera|McGonagall|Sirius|Black|Marge|Ripper|Fubster|Stan|Shunpike|Neville
+
+Longbottom|Ernie|Prang|Marsh|Cornelius|Fudge|Minister|Voldemort|Tom|Florean|Fortescue|Malkin|Cassandra|Vablatsky|Seamus|Finnigan|Dean|Thomas
+
+Crookshanks|Penelope|Clearwater|Remus|Lupin|Draco|Malfoy|Vincent|Crabbe|Gregory|Goyle|Poppy|Pomfrey|Albus|Dumbledore|Professor
+
+Kettleburn|Pansy|Parkinson|Cadogan|Fang|Sibyll|Trelawney|Buckbeak|Parvati|Patil|Lavender|Brown|Colin|Creevey|Argus|Filch|Hannah|Abbott|
+
+Marcus|Flint|Cedric|Diggory|Davey|Gudgeon|Moony|Wormtail|Padfoot|Prongs|Rosmerta|Peter|Pettigrew|Derek|Vector|Ernie|MacMillian
+
+Cho|Chang|Davies|Warrington|Montague|Derrick|Bole|Walden|Macnair' 
+
+to do:
+Run script see how many characters both occur 
+
+outcome: .. man .. female characters 
+
+
+
+
+
+
 
 
 
