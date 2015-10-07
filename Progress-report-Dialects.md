@@ -2,25 +2,25 @@ Some characters talk in a certain dialect, like Rubeus Hagrid and Stan Shunpike 
 
 **Chosen utterances of dialect:**
 
-A. Obvious utterances of Stan Shunpike's dialect:
-1. gerunds and words like “something” ending in "-in'" vs. "-ing";
-2. omission of the 'd' in “and”;
-3. omission of the 'h' in words beginning with an 'h';
-4. pronunciation of 'th' as 'f(f)' or 'v';
-5. contraction of word combinations like "'Choo" vs. "What did you" and "dincha" vs. "didn't you".
+A. Obvious utterances of Stan Shunpike's dialect:  
+1. gerunds and words like “something” ending in "-in'" vs. "-ing";  
+2. omission of the 'd' in “and”;  
+3. omission of the 'h' in words beginning with an 'h';  
+4. pronunciation of 'th' as 'f(f)' or 'v';  
+5. contraction of word combinations like "'Choo" vs. "What did you" and "dincha" vs. "didn't you".  
 
-B. Obvious utterances of Rubeus Hagrid's dialect:
-1. gerunds and words like “something”  ending in "-in'" vs. "-ing";
-2. omission of the 'd' in words like “and”;
-3. "ter" vs. "to";
-4. “yeh” vs. “you;
-5. omission of the 't' in words ending with a 't'.
+B. Obvious utterances of Rubeus Hagrid's dialect:  
+1. gerunds and words like “something”  ending in "-in'" vs. "-ing";  
+2. omission of the 'd' in words like “and”;  
+3. "ter" vs. "to";  
+4. “yeh” vs. “you;  
+5. omission of the 't' in words ending with a 't'.  
 
 We have chosen the utterances with the highest frequency, for statistical reasons. These are:
-– -in';
-– an';
-– ter;
-– yeh.
+– -in';  
+– an';  
+– ter;  
+– yeh.  
 
 **Results:**
 
