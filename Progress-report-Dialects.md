@@ -50,7 +50,7 @@ With the command wc -w we have counted the number of all words in the book, in t
     script  25946 words    24%
     script2  9808 words    10%
 
-This means that the number of words has decreased to 24% (script) – 10% (script2). 
+This means that the number of words has decreased from 100% to 24% (script) – 10% (script2). 
  
 In our subject 'Characters', we found that the occurrences of Stan and Hagrid had decreased in this way:
 
