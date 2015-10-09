@@ -22,7 +22,7 @@ Run script see how many characters both occur
 
 outcome: .. man .. female characters 
 
-
+Meer maile sub characters then female characters, this explains the huge difference in gender words. This can be further interpreted that harry potter as a whole is facing gender issues, both the sctipt as the book. 
 
 
 
@@ -124,6 +124,13 @@ By counting the female words and the male ones all together a better overview ca
 Interpretation
 
 The results show that both the filmscript and the book hide gender issues related aspects. Even though there are two male main characters and only one female main character, so if gender would be equal that means that twice as much ‘he’s’ can occur, ’he’ is almost seven times as much present as ‘she’. It is striking to notice that one of the most populair stories world wide has such gender issues hidden.
+
+Step 7
+
+Interpretation from a drifferent angle
+
+An other way to look at gender issues is to study the presence of non-main characters. After step .. and .. in the script dispription the following non-main charachters occured both in the book as in the script. 
+ 
 
 **Step 7**   
 
