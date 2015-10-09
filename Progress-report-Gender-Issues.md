@@ -3,22 +3,6 @@ Feedback Marijn:
 
 
 So the script that has been runt for character comparisons will apply here as well. (see step .. in the script explination of Gender issues.) 
-'Harry|Potter|Bathilda|Bagshot|Wendelin|Vernon|Dursley|Petunia|Dudley|Ron|Weasley|Hermione|Granger|Hedwig|Lily|James
-
-Errol|Arthur|Bill|Molly|Scabbers|Ginny|Percy|Fred|George|Hagrid|Minvera|McGonagall|Sirius|Black|Marge|Ripper|Fubster|Stan|Shunpike|Neville
-
-Longbottom|Ernie|Prang|Marsh|Cornelius|Fudge|Minister|Voldemort|Tom|Florean|Fortescue|Malkin|Cassandra|Vablatsky|Seamus|Finnigan|Dean|Thomas
-
-Crookshanks|Penelope|Clearwater|Remus|Lupin|Draco|Malfoy|Vincent|Crabbe|Gregory|Goyle|Poppy|Pomfrey|Albus|Dumbledore|Professor
-
-Kettleburn|Pansy|Parkinson|Cadogan|Fang|Sibyll|Trelawney|Buckbeak|Parvati|Patil|Lavender|Brown|Colin|Creevey|Argus|Filch|Hannah|Abbott|
-
-Marcus|Flint|Cedric|Diggory|Davey|Gudgeon|Moony|Wormtail|Padfoot|Prongs|Rosmerta|Peter|Pettigrew|Derek|Vector|Ernie|MacMillian
-
-Cho|Chang|Davies|Warrington|Montague|Derrick|Bole|Walden|Macnair' 
-
-to do:
-Run script see how many characters both occur 
 
 outcome: .. man .. female characters 
 
@@ -131,10 +115,61 @@ Interpretation from a drifferent angle
 
 An other way to look at gender issues is to study the presence of non-main characters. After step 4, 5, 6 and 7 in the script dispription of character comparison. The following non-main charachters occured both in the book as in the script:
 
-Problem:
+Black        337   29
+Buckbeak     93    19
+Cornelius    11    1
+Crookshanks  103   2
+Draco        9     2
+Dumbledore   162   14
+Dursleys     26    1
+Ernie        9     6
+Filch        23    4
+Fudge        109   2
+George       66    1
+Granger      18    3
+Hagrid       265   16
+Harry        2034  88
+Hedwig       35    2
+Hermione     668   14
+James        33    9
+Lily         16    4
+Longbottom   16    1
+Lupin        408   8
+Malfoy       186   10
+Marge        64    6
+McGonagall   113   3
+Minister     33    4
+Moony        8     2
+Neville      106   7
+Padfoot      10    2
+Parvati      19    1
+Percy        68    1
+Peter        47    8
+Pettigrew    103   13
+Petunia      32    3
+Pomfrey      38    2
+Professor    413   25
+Prongs       12    2
+Remus        15    7
+Ron          786   31
+Ronald       1     3
+Rosmerta     24    2
+Scabbers     111   12
+Shunpike     2     1
+Sirius       137   34
+Stan         52    1
+Stand        6     1
+Thomas       11    1
+Tom          16    2
+Trelawney    90    2
+Vernon       78    7
+Voldemort    48    5
+Weasley      111   4
+Wormtail 
+Problems:
 What are non-main characters? There is no definition for this.
-Solution: We chose non-characters as every character except for Harry, Hermione and Ron. 
- 
+Potter is also the 'term' witch the father of Harry is being referred to.
+Solution: We chose non-characters as every character except for Harry, Hermione and Ron. And we chose to leave Potter out because it is to time consuming to discover which 'Potter' refers to harry and which to Harry's father.
 
 **Step 7**   
 
