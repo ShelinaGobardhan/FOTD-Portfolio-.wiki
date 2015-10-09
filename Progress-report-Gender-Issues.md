@@ -103,67 +103,72 @@ Interpretation
 
 The results show that both the filmscript and the book hide gender issues related aspects. Even though there are two male main characters and only one female main character, so if gender would be equal that means that twice as much ‘he’s’ can occur, ’he’ is almost seven times as much present as ‘she’. It is striking to notice that one of the most populair stories world wide has such gender issues hidden.
 
-Step 7
+**Step 7**
 
-Interpretation from a drifferent angle
+Interpretation from a different angle:
 
-An other way to look at gender issues is to study the presence of non-main characters. After step 4 until 10 in the script dispription of character comparison. The following non-main charachters (after erasing the main characters) occured both in the book as in the script:
+An other way to look at gender issues is to study the presence of non-main characters. After step 4 until 10 in the script description of character comparison. The following non-main characters (after erasing the main characters) occurred both in the book as in the script:
 
-          book:   script:
-Shunpike     2     1 (m)
-Moony        8     2 (m)
-Draco        9     2 (m)
-Ernie        9     6 (m)
-Padfoot      10    2 (m)
-Cornelius    11    1 (m)
-Thomas       11    1 (m)
-Wormtail     11    2 (m)
-Remus        15    7 (m)
-Lily         16    4 (f)
-Longbottom   16    1 (m)
-Tom          16    2 (m)
-Parvati      19    1 (f)
-Filch        23    4 (m)
-Rosmerta     24    2 (f)
-Dursleys     26    1 (m/f)
-Petunia      32    3 (f)
-James        33    9 (m)
-Minister     33    4 (m)
-Pomfrey      38    2 (f)
-Peter        47    8 (m)
-Voldemort    48    5 (m)
-Stan         52    1 (m)
-Marge        64    6 (f)
-George       66    1 (m)
-Percy        68    1 (m)
-Vernon       78    7 (m)
-Trelawney    90    2 (f)
-Pettigrew    103   13(m)
-Neville      106   7 (m)
-Fudge        109   2 (m)
-Weasley      111   4 (m/f)
-McGonagall   113   3 (f)
-Sirius       137   34(m)
-Dumbledore   162   14(m)
-Malfoy       186   10(m)
-Hagrid       265   16(m)
-Black        337   29(m)
-Lupin        408   8 (m)
+          book   script  
 
-* First-names and surnames occur separate. 
-* Only human characters are taken into account because some non-human characters don't have an obvious gender and are manually erased from the list. 
+Shunpike     2     1 (m)  
+Moony        8     2 (m)  
+Draco        9     2 (m)  
+Ernie        9     6 (m)  
+Padfoot      10    2 (m)  
+Cornelius    11    1 (m)  
+Thomas       11    1 (m)  
+Wormtail     11    2 (m)  
+Remus        15    7 (m)  
+Lily         16    4 (f)  
+Longbottom   16    1 (m)  
+Tom          16    2 (m)  
+Parvati      19    1 (f)  
+Filch        23    4 (m)  
+Rosmerta     24    2 (f)  
+Dursleys     26    1 (m/f)  
+Petunia      32    3 (f)  
+James        33    9 (m)  
+Minister     33    4 (m)  
+Pomfrey      38    2 (f)  
+Peter        47    8 (m)  
+Voldemort    48    5 (m)  
+Stan         52    1 (m)  
+Marge        64    6 (f)  
+George       66    1 (m)  
+Percy        68    1 (m)  
+Vernon       78    7 (m)  
+Trelawney    90    2 (f)  
+Pettigrew    103   13(m)  
+Neville      106   7 (m)  
+Fudge        109   2 (m)  
+Weasley      111   4 (m/f)  
+McGonagall   113   3 (f)  
+Sirius       137   34(m)  
+Dumbledore   162   14(m)  
+Malfoy       186   10(m)  
+Hagrid       265   16(m)  
+Black        337   29(m)  
+Lupin        408   8 (m)  
 
-Problems:
-1a. What are non-main characters? There is no definition for this.
-2a. Potter is also the 'term' witch the father of Harry is being referred to.
-3a. Characters that are called professor does not give an indication of gender.
-4a. We could not find a code/script that recognized the gender of the names
-Solution: 
-1b. We chose non-characters as every character except for Harry, Hermione and Ron(ald). 
-2b. We chose to leave Potter out because it is to time consuming to discover which 'Potter' refers to harry and which to Harry's father.
-3b. We chose to leave 'Professor' out. 
-4b. The names where manually designated as female (f) or male (m)
-**Step 7**   
+* First-names and surnames occur separate.  
+ 
+* Only human characters are taken into account because some non-human characters don't have an obvious   
+gender and are manually erased from the list.   
+
+Problems:  
+1a. What are non-main characters? There is no definition for this.  
+2a. Potter both refer to Harry and Harry's father.  
+3a. Characters that are called professor does not give an indication of gender.  
+4a. We could not find a code/script that recognized the gender of the names.  
+
+Solution:   
+1b. We chose non-characters as every character except for Harry, Hermione and Ron(ald).   
+2b. We chose to leave Potter out because it is to time consuming to discover which 'Potter' refers to  Harry and which to Harry's father.  
+3b. We chose to leave 'Professor' out.   
+4b. The names where manually designated as female (f) or male (m).  
+
+**Step 8**     
 
 Conclusion related to the research question:
 
