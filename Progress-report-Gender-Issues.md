@@ -129,7 +129,11 @@ Step 7
 
 Interpretation from a drifferent angle
 
-An other way to look at gender issues is to study the presence of non-main characters. After step .. and .. in the script dispription the following non-main charachters occured both in the book as in the script. 
+An other way to look at gender issues is to study the presence of non-main characters. After step 4, 5, 6 and 7 in the script dispription of character comparison. The following non-main charachters occured both in the book as in the script:
+
+Problem:
+What are non-main characters? There is no definition for this.
+Solution: We chose non-characters as every character except for Harry, Hermione and Ron. 
  
 
 **Step 7**   
