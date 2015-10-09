@@ -109,7 +109,7 @@ Interpretation from a different angle:
 
 An other way to look at gender issues is to study the presence of non-main characters. After step 4 until 10 in the script description of character comparison. The following non-main characters (after erasing the main characters) occurred both in the book as in the script:
 
-          book   script  
+* left=book right=script
 
 Shunpike     2     1 (m)  
 Moony        8     2 (m)  
