@@ -1,12 +1,6 @@
-Feedback Marijn:
-- For the gender analysis, you could take into account the gender balance of the non-main characters. E.g. if the majority of them are male, than that perhaps partly explains the seven-to-one ratio. Also, running the script gives an error in the last line, there seems to be an stray double quote character.
 
 
-So the script that has been runt for character comparisons will apply here as well. (see step .. in the script explination of Gender issues.) 
 
-outcome: .. man .. female characters 
-
-Meer maile sub characters then female characters, this explains the huge difference in gender words. This can be further interpreted that harry potter as a whole is facing gender issues, both the sctipt as the book. 
 
 
 
@@ -173,4 +167,4 @@ Solution:
 
 Conclusion related to the research question:
 
-We can conclude that there is hardly any difference between the book and the script when it comes to gender issues. The both show a striking difference (see step 6 where the numbers of how many times the gender words occur). The only words that showed gender equality are 'wizard' and 'witch'. 
+We can conclude that there is hardly any difference between the book and the script when it comes to gender issues. The both show a striking difference (see step 6 where the numbers of how many times the gender words occur). The only words that showed gender equality are 'wizard' and 'witch'. When looking deeper into gender issues and invloving the non-main characters that both occur in the book and the script we can see that male words occur strikingly more because of the fact that there are more male characters.  this explains the huge difference in gender words. This can be further interpreted that harry potter as a whole is facing gender issues, both the script as the book. Women are clearly under-represented. 
