@@ -1,11 +1,11 @@
 The last element to be compared was ‘locations’. Five important locations were chosen: Azkaban, Hogsmeade, Hogwarts, Shrieking Shack and Whomping Willow. In running the code there occurred no big problems, except one complication. Two of the locations consisted of two words, namely Shrieking Shack and Whomping Willow. It wasn’t possible to get this words resulted next to each other, because the words frequency list order the words under neat each other. 
 
 
-    $ cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >       azkabanbook.word_freq.csv
+    cat azkabanbook.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' >       azkabanbook.word_freq.csv
 
-    $ cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
+    cat azkabanscript.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript.word_freq.csv
 
-    $ join booklocations.csv scriptlocations.csv| column -t
+    join booklocations.csv scriptlocations.csv| column -t
 
 >Azkaban    47   11
 
@@ -31,9 +31,9 @@ With the interpretation of all the locations we were wondering what this could t
 
 For a closer look at the texts the following codes were used for each word:
 
-    $ grep "Azkaban" azkabanbook.txt
+    grep "Azkaban" azkabanbook.txt
 
-    $ grep "Azkaban" azkabanscript.txt
+    grep "Azkaban" azkabanscript.txt
 
 The codes for all the words can be found under ‘Code locations comparison’ and the codes with the results can be found under ‘Code locations qualitative analysis’. 
 
@@ -47,7 +47,29 @@ Hogwarts is mentioned the most of all the locations (92 times). Although, in the
 
 Finally, the location of Whomping Willow is mentioned almost as much as in the book as in the movie. In both texts Whomping Willow is most mentioned as a back ground description and both in the book and in the movie Whomping Willow appears two times as an actual scene location. 
 
-**Conclusion**
+**Locations is direct speech**
 
-So, there is actually no big difference between the locations in the book and in the movie. If we relate this interpretation back to the research question then the answer is that for the locations, the movie doesn’t differ a lot from the book, it even adds to the imagination of the readers by showing images of the wonderful world of Hogwarts. 
+To analyse the locations of this story more closely we want to look at how these place names are mentioned in the direct speech of the characters, so we can make a better conclusion about the use of the locations. Obviously Harry, Ron and Hermione are speaking most of the times, so we run a code that combines the locations and the characters. 
+
+These are the codes we tried to run before we found the right one: 
+
+    grep -w 'Harry\|Azkaban' azkabanbook.txt
+
+    grep -w "'Harry\|Azkaban'" azkabanbook.txt
+
+    grep -w "'Harry\|Azkaban'" azkabanbook.txt
+
+    grep "'Harry\|Azkaban'" azkabanbook.txt
+
+    grep -w '"Harry\|Azkaban\"' azkabanbook.txt
+
+    grep -w '"Harry|Azkaban\"' azkabanbook.txt
+
+First we used –w, because this is supposed to combine the words you’re looking for. This didn’t work, because this code just gave us all the lines that contained ‘Harry’. Then we thought the problem was either the quotes or the position of the slash. But actually the problem was the ‘-w’ and the ‘|’. So with the following code we found lines containing both the words of the character and the location.
+
+    grep 'Harry' azkabanbook.txt | grep 'Azkaban'
+
+
+ 
+
 
