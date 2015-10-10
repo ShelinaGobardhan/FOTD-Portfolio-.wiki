@@ -49,25 +49,29 @@ Finally, the location of Whomping Willow is mentioned almost as much as in the b
 
 **Locations is direct speech**
 
-To analyse the locations of this story more closely we want to look at how these place names are mentioned in the direct speech of the characters, so we can make a better conclusion about the use of the locations. Obviously Harry, Ron and Hermione are speaking most of the times, so we run a code that combines the locations and the characters. 
+To analyse the locations of this story more closely we want to look at how these place names are mentioned in the direct speech of the characters, so we can make a better conclusion about the use of the locations. We choose the locations: Hogsmeade, Shrieking Shack and Whoomping Willow, beacause 'Azkaban' is only mentioned in the book and never a real locations and 'Hogwarts' is the biggest location, so this won't tell anything special. Obviously Harry, Ron and Hermione are speaking most of the times, so we run a code that combines the the three locations and the three characters. 
 
 These are the codes we tried to run before we found the right one: 
 
-    grep -w 'Harry\|Azkaban' azkabanbook.txt
+    grep -w 'Harry\|Hogsmeade' azkabanbook.txt
 
-    grep -w "'Harry\|Azkaban'" azkabanbook.txt
+    grep -w "'Harry\|Hogsmeade'" azkabanbook.txt
 
-    grep -w "'Harry\|Azkaban'" azkabanbook.txt
+    grep -w "'Harry\|Hogsmeade'" azkabanbook.txt
 
-    grep "'Harry\|Azkaban'" azkabanbook.txt
+    grep "'Harry\|Hogsmeade'" azkabanbook.txt
 
-    grep -w '"Harry\|Azkaban\"' azkabanbook.txt
+    grep -w '"Harry\|Hogsmeade\"' azkabanbook.txt
 
-    grep -w '"Harry|Azkaban\"' azkabanbook.txt
+    grep -w '"Harry|Hogsmeade\"' azkabanbook.txt
 
 First we used –w, because this is supposed to combine the words you’re looking for. This didn’t work, because this code just gave us all the lines that contained ‘Harry’. Then we thought the problem was either the quotes or the position of the slash. But actually the problem was the ‘-w’ and the ‘|’. So with the following code we found lines containing both the words of the character and the location.
 
-    grep 'Harry' azkabanbook.txt | grep 'Azkaban'
+    grep 'Harry' azkabanbook.txt | grep 'Hogsmeade'
+
+    grep 'Harry' azkabanbook.txt | grep 'Shrieking Shack'
+
+    grep 'Harry' azkabanbook.txt | grep 'Whomping Willow'
 
 
  
