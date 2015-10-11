@@ -78,6 +78,11 @@ First we used –w, because this is supposed to combine the words you’re looki
 The lines in which Harry and Hogsmeade are both mentioned tells us more about how Harry talks about Hogsmeade. In the beginning of the book Harry mentions Hogsmeade, because he wants to get permission to visit the wizards village or he is secretly finding a way to visit. Secondly he mentions it, because he hears everybody else talk about the village which makes him jealous. And lastly Harry mentioned Hogsmeade because he is actually there. 
 
 
+The second location ‘Shrieking Shack’ is not mentioned by Harry himself, but by other people who talk about Harry and Shrieking Shack in on line. The first time when Percy mentions that Hogsmeade is not a big deal to visit, except for a ghostly visit to Shrieking Shack. Secondly when Hermione mentions that she and Harry are in Shrieking Shack after they followed Ron and the black dog under the Whomping Willow and thirdly because professor Lupin gives back Harry’s invisibility cloak and Marauder’s map which he found in Shrieking Shack. 
+
+Also with the third location Harry only one mentioned the ‘Whomping Willow’ himself when he and Hermoine want to rescue Sirius and Buckbeack. The other times the Whomping Willow is mentioned by Ron when Harry’s broomstick is destroyed by it. By Fred and George when they are explaining the Marauder’s map to him and lastly when Professor Lupin explains that the Whomping Willow was planted for him so he could transform to a werewolf where nobody would follow him. 
+
+
 
  
 
