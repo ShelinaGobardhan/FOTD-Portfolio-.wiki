@@ -100,6 +100,39 @@ This gives the following output (same random sample):
 
 >Harry        2034  25.9737    543  33.1704
 
+However it also might be interesting to roughly compare these statistics with the numbers from the output one gets while using a script without name indication of the speaker. 
+Firstly, a word frequency list of the script without name indication was created: 
+
+    cat azkabanscript2.txt | tr -sc '[A-Z][a-z]' '[\012*]' | sort | uniq -c | awk '{print $2 "\t" $1}' > azkabanscript2.word_freq.csv
+
+Secondly, a search for the frequency of character appearances was conducted: 
+
+    cat azkabanscript2.word_freq.csv | grep -E 'Harry|Potter|Bathilda|Bagshot|Wendelin|Vernon|Dursley|Petunia|Dudley|Ron|Weasley|Hermione|Granger|Hedwig|Lily|James|Errol|Arthur|Bill|Molly|Scabbers|Ginny|Percy|Fred|George|Hagrid|Minvera|McGonagall|Sirius|Black|Marge|Ripper|Fubster|Stan|Shunpike|Neville|Longbottom|Ernie|Prang|Marsh|Cornelius|Fudge|Minister|Voldemort|Tom|Florean|Fortescue|Malkin|Cassandra|Vablatsky|Seamus|Finnigan|Dean|Thomas|Crookshanks|Penelope|Clearwater|Remus|Lupin|Draco|Malfoy|Vincent|Crabbe|Gregory|Goyle|Poppy|Pomfrey|Albus|Dumbledore|Professor|Kettleburn|Pansy|Parkinson|Cadogan|Fang|Sibyll|Trelawney|Buckbeak|Parvati|Patil|Lavender|Brown|Colin|Creevey|Argus|Filch|Hannah|Abbott|Marcus|Flint|Cedric|Diggory|Davey|Gudgeon|Moony|Wormtail|Padfoot|Prongs|Rosmerta|Peter|Pettigrew|Derek|Vector|Ernie|MacMillian|Cho|Chang|Davies|Warrington|Montague|Derrick|Bole|Walden|Macnair' | column -t > script2characters.csv
+
+Lastly, a command was used to be able to compare the lists: 
+
+    paste bookcharacters.csv scriptcharacters.csv script2characters.csv | column -t 
+
+    paste bookcharacters.csv scriptcharacters.csv script2characters.csv | column -t > bookscriptscript2characters.csv
+
+    cat bookscriptscript2characters.csv
+
+The output looked like this: 
+
+Abbott         1     Black        76   Black        29
+
+Albus          5     Brown        2    Buckbeak     19
+
+Arthur         6     Buckbeak     54   Cornelius    1
+
+Bagshot        1     Cadogan      5    Crookshanks  2
+
+...
+
+The first column shows the characters that appear in the book, the second column the characters from the script with name indication and the third column shows the characters from the script without name indication. 
+From this output you can conclude at first sight that the script without name indication is the most removed from the book compared to the script with name indication. The script with names has an output is slightly over half as long compared to the output from book. The script without names' output is considerably less long than that. This can be due to the fact that because of the omission of the names of the speaking characters, one does not know who is speaking, unless another speaker adresses them. Leaving out a lot of characters that are most certainly present, but not in a way that they can be noticed by our computers. 
+In the book it is explicitly mentioned who is talking to whom and thus it is easier to get an image of the importance of characters by their appearance. Whoever this is not the case for the film scripts. One has to keep in mind that a lot is depicted by the presence and appearance of actors in the movie and because of that there is less need to make certain things explicit as they can be seen on screen by the audience.
+
 **Conclusion:**
 To summarize our findings:  It has shown that not all the characters that appear in the book are also mentioned or given screen time in the movie.  For  characters that are mentioned and given screen time there is a shift that occurs in the importance of the part of certain characters in the movie adaptation of the book.  Thus,  in conclusion  we can say that the movie is significantly different from the book when it comes to character appearance.
 
