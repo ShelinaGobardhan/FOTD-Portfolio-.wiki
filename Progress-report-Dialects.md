@@ -26,12 +26,28 @@ These are:
 – ter;  
 – yeh.  
 
+**-ing without 1-syllable words:**
+
+With the first code we made, all words ending in "-ing" were counted, but in dialect only words ending in "-ing" with two or more syllables loose their 'g'. Because of that we decided to count all 1-syllable words in the files with our first results for book and script:
+
+tr -sc '[A-Z][a-z]' '[\012*]'  < azkabanscript_standard_gerund.csv |
+grep -i '^[^aeiou]*[aeiou][^aeiou]*$' > azkabanscript_standard_gerund_1syll.csv 
+wc -l  azkabanscript_standard_gerund_1syll.csv #counts all occurrences of 1-syllable words ending in "-ing" in script
+
+This resulted in files containing not only 1-syllable words, but 2-syllable words with 'y' in it too. The solution was to add the 'y' to the list of vocals:
+
+grep -i '^[^aeiouy]*[aeiouy][^aeiouy]*$'
+
+With this corrected code only 1-syllable words were counted, and this number could be subtracted from the original number to achieve the right number of words ending in "-ing" that loose their 'g' in dialect.
+
 **Results:**
 
     Utterance   Character(s)      Book number   Script number   Book -> script % 
 
     in'         Stan and Hagrid            68               7                10%  
-    ing                                  4356             701                16% 
+    ing (all words)                      4356             701                16%   
+    ing (1-syllable words)                124              20
+    ing (words with 2 or more syllables) 4232             681                16%
 
     an'         Stan and Hagrid            52              11                21%  
     and                                  2677             465                17%  
