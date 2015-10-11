@@ -31,7 +31,7 @@ These are:
 With the first code we made, all words ending in "-ing" were counted, but in dialect only words ending in "-ing" with two or more syllables loose their 'g'. In the little files with our first results for dialect occurrences we quickly could see that in each file one word should not have been counted, but the other files were too big. Because of that we decided to count all 1-syllable words in the files with our first results for standard occurrences in book and script:
 
 tr -sc '[A-Z][a-z]' '[\012*]'  < azkabanscript_standard_gerund.csv |  
-grep -i '^[^aeiou]*[aeiou][^aeiou]*$' > azkabanscript_standard_gerund_1syll.csv  
+grep -i '^[^aeiou]*[aeiou][^aeiou]*$'  > azkabanscript_standard_gerund_1syll.csv  
 wc -l  azkabanscript_standard_gerund_1syll.csv #counts all occurrences of 1-syllable words ending in "-ing" in script  
 
 This resulted in files containing not only 1-syllable words, but 2-syllable words with 'y' in it too. The solution was to add the 'y' to the list of vocals:  
