@@ -117,7 +117,7 @@ Lastly, a command was used to be able to compare the lists:
 
     cat bookscriptscript2characters.csv
 
-The output looked like this: 
+Which gave the following output: 
 
 Abbott         1     Black        76   Black        29
 
@@ -134,7 +134,7 @@ From this output you can conclude at first sight that the script without name in
 In the book it is explicitly mentioned who is talking to whom and thus it is easier to get an image of the importance of characters by their appearance. Whoever this is not the case for the film scripts. One has to keep in mind that a lot is depicted by the presence and appearance of actors in the movie and because of that there is less need to make certain things explicit as they can be seen on screen by the audience.
 
 **Conclusion:**
-To summarize our findings:  It has shown that not all the characters that appear in the book are also mentioned or given screen time in the movie.  For  characters that are mentioned and given screen time there is a shift that occurs in the importance of the part of certain characters in the movie adaptation of the book.  Thus,  in conclusion  we can say that the movie is significantly different from the book when it comes to character appearance.
+To summarize our findings:  It has shown that not all the characters that appear in the book are also mentioned or given screen time in the movie. For  characters that are mentioned and given screen time there is a shift that occurs in the importance of the part of certain characters in the movie adaptation of the book.  Thus, in conclusion  we can say that the movie is significantly different from the book when it comes to character appearance. However when comparing the book with the scripts from its movie adaptation one has to keep the different natures of books and films in mind: In books everything that happens, such as who is speaking has to be made explicit in the writing of the author so that the reader will be able to create the image of the events in his mind. This is not neccesary for a person who is watching a movie on a big screen, where all the events that take place in the book are depicted by the presence and appearance of actors and props. This lowers the need to  make certain things explicit in the film script as they can be seen on screen by the audience.
 
 
 
