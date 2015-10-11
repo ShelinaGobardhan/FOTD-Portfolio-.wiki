@@ -82,6 +82,14 @@ The second location ‘Shrieking Shack’ is not mentioned by Harry himself, but
 
 Also with the third location Harry only one mentioned the ‘Whomping Willow’ himself when he and Hermoine want to rescue Sirius and Buckbeack. The other times the Whomping Willow is mentioned by Ron when Harry’s broomstick is destroyed by it. By Fred and George when they are explaining the Marauder’s map to him and lastly when Professor Lupin explains that the Whomping Willow was planted for him so he could transform to a werewolf where nobody would follow him. 
 
+**Conclusion**
+ 
+The first conclusion made for the preliminary portfolio was that there is no big difference between the locations in the book and in the movie. We even concluded that the movie didn’t differ a lot from the book, it even added to the imagination of the readers by showing images of the wonderful world of Hogwarts.
+
+Does the second analyses with finding lines where ‘Harry’ and one of the three locations are both mentioned add anything to this conclusion? For the analyses of the book it does, because we can see that the important locations are not only mentioned by Harry, but also by a lot of other characters, so there is a lot of interaction with the important elements of the story. For the comparison of the book with script it doesn’t give any more information, because the codes didn’t give any results for the movie script, probably because the script doesn’t have quotes. 
+
+So we conclude that there is still no big difference between the locations in the book and in the movie. 
+
 
 
  
