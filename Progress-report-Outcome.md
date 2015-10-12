@@ -23,7 +23,8 @@ For the comparison of the book with script it doesn’t give any more informatio
 
 To come back to our research question : “How do movies adapted from books differ from the book itself?”, we can conclude that, in the case of our data sets, a movie adaptation  significantly differs from its original work when it comes to character appearance. Shifts occurs in the importance of the part of certain characters in the movie adaptation as opposed to the book. 
 
-When we look at the use of dialect utterances, we find almost no differences between the book and the movie.  All percentages in the table with results of the chosen utterances of dialect are within the range of 'decreasing-percentages' from book to script, except the percentages of "yeh" vs. "you": the utterance "yeh" is far more used in the script than one would expect.
+When we look at the use of dialect utterances, we find almost no differences between the book and the movie.  
+All percentages in the table with results of the chosen utterances of dialect are within the range of 'decreasing-percentages' from book to script, except the percentages of "yeh" vs. "you": the utterance "yeh" is far more used in the script than one would expect.  
 An explanation of this result could be, that it is a simple word to use by an actor to give an idea of speaking dialect.
 
 When it comes to locations in the movie there does not seem to be a large difference between the locations in the book and in the movie. Furthermore, our research has brought to light striking differences in the use of gender in both the film as the book. The only words that showed gender equality are 'wizard' and 'witch'. We can also see that male words occur strikingly more because of the fact that there are more male characters and women are clearly under-represented. 
