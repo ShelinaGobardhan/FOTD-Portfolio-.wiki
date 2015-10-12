@@ -25,6 +25,9 @@ To come back to our research question : “How do movies adapted from books diff
 
 Dialects: 
 
+All percentages in the table with results of the chosen utterances are within the range of 'decreasing-percentages' from book to script, except the percentages of "yeh" vs. "you": the utterance "yeh" is far more used in the script than one would expect.
+An explanation of this result could be, that it is a simple word to use by an actor to give an idea of speaking dialect.
+
 When it comes to locations in the movie there does not seem to be a large difference between the locations in the book and in the movie. Furthermore, our research has brought to light striking differences in the use of gender in both the film as the book. The only words that showed gender equality are 'wizard' and 'witch'. We can also see that male words occur strikingly more because of the fact that there are more male characters and women are clearly under-represented. 
 
 In conclusion we can say that the most significant changes are made in the distribution of screen time for the characters. This leads to shifts in importance of characters and gender issues that are plainly visible on and off the big screen. 
