@@ -47,15 +47,13 @@ Hogwarts is mentioned the most of all the locations (92 times). Although, in the
 
 Finally, the location of Whomping Willow is mentioned almost as much as in the book as in the movie. In both texts Whomping Willow is most mentioned as a back ground description and both in the book and in the movie Whomping Willow appears two times as an actual scene location. 
 
-**Locations is direct speech**
+**Locations in direct speech**
 
-To analyse the locations of this story more closely we want to look at how these place names are mentioned in the direct speech of the characters in the book, so we can make a better conclusion about the use of the locations. We choose the locations: Hogsmeade, Shrieking Shack and Whoomping Willow, beacause 'Azkaban' is only mentioned in the book and never a real locations and 'Hogwarts' is the biggest location, so this won't tell anything special. Obviously Harry is speaking most of the times, so we run a code that combines the the character Harry and the three locations. 
+To analyse the locations of this story more closely we want to look at how these place names are mentioned in the direct speech of the characters in the book, so we can make a better conclusion about the use of the locations. We choose the locations: Hogsmeade, Shrieking Shack and Whoomping Willow, because 'Azkaban' is only mentioned in the book and never a real locations and 'Hogwarts' is the biggest location, so this won't tell anything special. Obviously Harry is speaking most of the times, so we run a code that combines the the character Harry and the three locations. 
 
 These are the codes we tried to run before we found the right one: 
 
     grep -w 'Harry\|Hogsmeade' azkabanbook.txt
-
-    grep -w "'Harry\|Hogsmeade'" azkabanbook.txt
 
     grep -w "'Harry\|Hogsmeade'" azkabanbook.txt
 
