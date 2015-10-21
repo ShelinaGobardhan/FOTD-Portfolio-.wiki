@@ -1,6 +1,6 @@
-Some characters talk in a certain dialect, like Rubeus Hagrid and Stan Shunpike (the conductor of the Knight bus), but how is this portrayed in the book and the movie (script)?
+Some characters talk in a certain dialect like Rubeus Hagrid and Stan Shunpike (the conductor of the Knight bus), but how is this portrayed in the book and the movie (script)?
 
-**Chosen utterances of dialect:**
+**Chosen utterances of dialect:** 
 
 A. Obvious utterances of Stan Shunpike's dialect: 
  
@@ -28,7 +28,7 @@ These are:
 
 **"-ing" without 1-syllable words:**
 
-With the first code we made, all words ending in "-ing" were counted, but in dialect only words ending in "-ing" with two or more syllables loose their 'g'. In the little files with our first results for dialect occurrences we quickly could see that in each file one word should not have been counted, but the other files were too big. Because of that we decided to count all 1-syllable words in the files with our first results for standard occurrences in book and script:
+With the first code we made all words ending in "-ing" were counted, but in dialect only words ending in "-ing" with two or more syllables loose their 'g'. In the little files with our first results for dialect occurrences we quickly could see that in each file one word should not have been counted, but the other files were too big. Because of that we decided to count all 1-syllable words in the files with our first results for standard occurrences in book and script:
 
 tr -sc '[A-Z][a-z]' '[\012*]'  < azkabanscript_standard_gerund.csv |  
 grep -i '^[^aeiou]*[aeiou][^aeiou]*$'  > azkabanscript_standard_gerund_1syll.csv  
@@ -68,12 +68,12 @@ With the command wc -w we have counted the number of all words in the book, in t
 
 This means that the number of words has decreased from 100% to 24% (script with stagenames) or 10% (script without stagenames). 
  
-In our subject 'Characters', we found that the occurrences of Stan and Hagrid had decreased in this way:
+In our subject 'Characters' we found that the occurrences of Stan and Hagrid had decreased in this way:
 
     Character   Occurrences in book   Occurrences in script2   Book -> script %   
     Stan                         52                        7                14%  
     Hagrid                      265                       53                20%    
 
-All percentages in the table with results of the chosen utterances are within this range of 'decreasing-percentages' (of numbers of words and occurrences of characters) from book to script, except the percentages of "yeh" vs. "you": the utterance "yeh" is far more used in the script than one would expect.  
+All percentages in the table with results of the chosen utterances are within this range of 'decreasing-percentages' (of numbers of words and occurrences of characters) from book to script except the percentages of "yeh" vs. "you": the utterance "yeh" is far more used in the script than one would expect.  
 
-An explanation of this result could be, that it is a simple word to use by an actor to give an idea of speaking dialect.
+An explanation of this result could be that it is a simple word to use by an actor to give an idea of speaking dialect.
